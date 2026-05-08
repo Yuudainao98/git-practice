@@ -1,0 +1,17 @@
+# Practice config file
+service:
+  name: vpn-monitor
+  version: "1.0"
+  enabled: true
+
+servers:
+  - name: server-01
+    region: eu-west
+    status: active
+  - name: server-02
+    region: us-east
+    status: active
+
+alerting:
+  enabled: true
+  threshold: 95
